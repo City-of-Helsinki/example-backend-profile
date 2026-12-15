@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/City-of-Helsinki/example-backend-profile/compare/example-backend-profile-v0.2.3...example-backend-profile-v0.2.4) (2026-12-15)
+
+
+### Dependencies
+
+* Bump django from 5.2.17 to 5.2.20 ([f1dd05a](https://github.com/City-of-Helsinki/example-backend-profile/commit/f1dd05abe22ec8ffb9512b0a8be7f8af3122bcf4))
+
 ## [0.2.3](https://github.com/City-of-Helsinki/example-backend-profile/compare/example-backend-profile-v0.2.2...example-backend-profile-v0.2.3) (2026-11-10)
 
 

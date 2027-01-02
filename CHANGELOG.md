@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.5](https://github.com/City-of-Helsinki/example-backend-profile/compare/example-backend-profile-v0.2.4...example-backend-profile-v0.2.5) (2027-01-02)
+
+
+### Dependencies
+
+* Bump sqlparse from 0.6.0 to 0.6.1 ([9ce39a2](https://github.com/City-of-Helsinki/example-backend-profile/commit/9ce39a2d24ac9044ecee1609134295c800e684b3))
+
 ## [0.2.4](https://github.com/City-of-Helsinki/example-backend-profile/compare/example-backend-profile-v0.2.3...example-backend-profile-v0.2.4) (2026-12-15)
 
 
